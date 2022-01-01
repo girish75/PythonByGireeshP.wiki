@@ -33,8 +33,13 @@ The result is the following with the following index.
 <p>We can use the “len” command to obtain the length of a tuple. l = len(Rating)
 As there are 17 elements now after concatenate, the result is 17.
 </p>
-<p>Tuples are immutable, which means we can't change them. To see why this is important, let's see what happens when we set the variable Ratings 1
-to ratings. Let's use the image to provide a simplified explanation of what’s going on. Each variable does not contain a tuple, but references the same immutable tuple object. See the ‘objects and classes’ module for more about objects.
+<p>**Tuples are immutable**, which means we can't change them. To see why this is important, let's see what happens when we set the variable Ratings 1
+to ratings. 
+Rating = Rating1
+print(Rating)
+pring(Rating1)
+
+Each variable does not contain a tuple, but references the same immutable tuple object. See the ‘objects and classes’ module for more about objects.
 
 Let's say we want to change the element at index 2. Because tuples are immutable, we can't. Therefore, Ratings 1 will not be affected by a change in Rating because the tuple is immutable i.e., we can't change it.
 We can assign a different tuple to the Ratings variable.
